@@ -1,0 +1,67 @@
+label	template	length	orientation	retained	gap	different	positions	ignoring_1_3_9	unconstrained_rotation_edit_distance
+Wima only	ΟΟΗΜΟ ΤΑΚΤΟΟ	11	cw	τοοοοημοτακ		7	2,3,6,7,8,9,11	5	7
+Wima only	ΟΟΗΜΟ ΤΑΚΤΟΟ	11	ccw	μηοοοοτκατο		8	1,2,3,6,7,8,9,10	5	8
+Wima short king	ϷΑΟ ΟΟΗΜΟ ΤΑΚΤΟΟ	14	cw	τακτοοϸαοοο	ημο	6	3,4,6,7,9,10	4	8
+Wima short king	ϷΑΟ ΟΟΗΜΟ ΤΑΚΤΟΟ	14	ccw	οαϸοοτκατομ	ηοο	7	1,3,6,7,9,10,11	4	8
+Wima short spelling *	ΟΟΗΜΟ ΤΑΚΟΟ ΚΟϷΑΝΟ	16	cw	τακοοκοϸανο	οοημο	6	3,6,7,8,9,10	4	9
+Wima short spelling *	ΟΟΗΜΟ ΤΑΚΟΟ ΚΟϷΑΝΟ	16	ccw	ομηοοοναϸοκ	οοκατ	7	1,2,3,6,9,10,11	4	10
+Takto Kushan	ΤΑΚΤΟΟ ΚΟϷΑΝΟ	12	cw	οοκοϸανοτακ	τ	7	1,2,3,5,8,9,11	4	7
+Takto Kushan	ΤΑΚΤΟΟ ΚΟϷΑΝΟ	12	ccw	κατοναϸοκοο	τ	7	1,3,5,7,8,9,10	4	7
+Wima Kushan *	ΟΟΗΜΟ ΚΟϷΑΝΟ	11	cw	ϸανοοοημοκο		7	1,3,6,7,8,9,10	4	7
+Wima Kushan *	ΟΟΗΜΟ ΚΟϷΑΝΟ	11	ccw	ομηοοοναϸοκ		7	1,2,3,6,9,10,11	4	7
+Great saviour (DN)	ΒΩΓΟ Ι ΣΤΟΡΓΟ	11	cw	τοργοβωγοισ		8	2,4,6,7,8,9,10,11	6	8
+Great saviour (DN)	ΒΩΓΟ Ι ΣΤΟΡΓΟ	11	ccw	τσιογωβογρο		8	2,3,5,6,7,8,9,10	6	8
+King of kings	ϷΑΟΝΑΝΟ ϷΑΟ	10	cw	length outside model					5
+King of kings	ϷΑΟΝΑΝΟ ϷΑΟ	10	ccw	length outside model					6
+King of kings Wima *	ϷΑΟΝΑΝΟ ϷΑΟ ΟΟΗΜΟ	15	cw	οϸαονανοϸαο	οοημ	6	1,2,3,5,8,9	3	9
+King of kings Wima *	ϷΑΟΝΑΝΟ ϷΑΟ ΟΟΗΜΟ	15	ccw	οαϸονανοαϸο	μηοο	6	1,3,5,8,9,10	3	8
+Victorious king *	ΟΑΝΙΝΔΟ ϷΑΟ	10	cw	length outside model					5
+Victorious king *	ΟΑΝΙΝΔΟ ϷΑΟ	10	ccw	length outside model					6
+King Wanafar *	ϷΑΟ ΟΑΝΑΦΑΡΟ	11	cw	οϸαοοαναϕαρ		5	1,2,3,9,11	2	4
+King Wanafar *	ϷΑΟ ΟΑΝΑΦΑΡΟ	11	ccw	οαϸοραϕαναο		5	1,3,5,7,9	2	5
+King Shahr-wanind *	ϷΑΟ ϷΑΡΟΟΑΝΙΝΔΟ	14	cw	ϸαροοανινδο	ϸαο	4	1,8,9,10	2	6
+King Shahr-wanind *	ϷΑΟ ϷΑΡΟΟΑΝΙΝΔΟ	14	ccw	ϸοαϸοδνιναο	ορα	7	1,2,3,4,6,8,9	4	8
+King Wanekhan *	ϷΑΟ ΟΑΝΗΧΑΝΟ	11	cw	οϸαοοανηχαν		5	1,2,3,8,11	3	4
+King Wanekhan *	ϷΑΟ ΟΑΝΗΧΑΝΟ	11	ccw	οαϸοναχηναο		6	1,3,5,7,8,9	3	6
+Kushan king *	ΚΟϷΑΝΟ ϷΑΟ	9	cw	length outside model					6
+Kushan king *	ΚΟϷΑΝΟ ϷΑΟ	9	ccw	length outside model					7
+Smith 1898	ΒΙΖΑΓΟ ΟΑΝΑΔΑΟ	13	cw	ζαγοοαναδαο	βι	3	1,3,9	0	5
+Smith 1898	ΒΙΖΑΓΟ ΟΑΝΑΔΑΟ	13	ccw	αζιβοαδαναο	ογ	6	1,2,3,4,7,9	3	7
+Bizago plus unchanged second *	ΒΙΖΑΓΟ ΟΑΝΑΧΑΟ	13	cw	ζαγοοαναχαο	βι	2	1,3	0	4
+Bizago plus unchanged second *	ΒΙΖΑΓΟ ΟΑΝΑΧΑΟ	13	ccw	αζιβοαχαναο	ογ	6	1,2,3,4,7,9	3	7
+Sun and moon Greek	ΗΛΙΟΣ ΣΑΛΗΝΗ	11	cw	ηηλιοσσαλην		9	1,2,3,4,6,7,9,10,11	6	9
+Sun and moon Greek	ΗΛΙΟΣ ΣΑΛΗΝΗ	11	ccw	ιληηνηλασσο		9	1,2,3,4,5,6,7,9,10	6	9
+Two warriors	ΣΚΑΝΔΟ ΚΟΜΑΡΟ ΒΙΖΑΓΟ	18	cw	length outside model					11
+Two warriors	ΣΚΑΝΔΟ ΚΟΜΑΡΟ ΒΙΖΑΓΟ	18	ccw	length outside model					11
+Righteous and just *	ΡΑϷΤΟΓΟ Ι ΛΑΔΕΙΓΟ	15	cw	ειγοραϸτογο	ιλαδ	8	1,2,3,5,7,8,9,10	5	10
+Righteous and just *	ΡΑϷΤΟΓΟ Ι ΛΑΔΕΙΓΟ	15	ccw	δαλιογοτϸαρ	ογιε	8	1,3,4,6,7,8,9,11	5	9
+Mahasena Visakha *	ΜΑΑΣΗΝΟ ΒΙΖΑΓΟ	13	cw	ζαγομαασηνο	βι	7	1,3,5,7,8,9,10	4	9
+Mahasena Visakha *	ΜΑΑΣΗΝΟ ΒΙΖΑΓΟ	13	ccw	ζιβονησααμο	γα	8	1,2,3,5,6,7,9,10	5	9
+Shahr-wanind	ϷΑΡΟΟΑΝΙΝΔΟ	11	cw	ϸαροοανινδο		4	1,8,9,10	2	4
+Shahr-wanind	ϷΑΡΟΟΑΝΙΝΔΟ	11	ccw	οραϸοδνιναο		7	1,2,3,4,6,8,9	4	7
+Wima Takto Kushan	ΟΟΗΜΟ ΤΑΚΤΟΟ ΚΟϷΑΝΟ	17	cw	length outside model					10
+Wima Takto Kushan	ΟΟΗΜΟ ΤΑΚΤΟΟ ΚΟϷΑΝΟ	17	ccw	length outside model					10
+Son of god king *	ΒΑΓΟΠΟΡΟ ϷΑΟ	11	cw	ποροϸαοβαγο		7	1,2,5,7,8,9,10	4	7
+Son of god king *	ΒΑΓΟΠΟΡΟ ϷΑΟ	11	ccw	ροπογαβοαϸο		8	1,2,3,5,7,8,9,10	5	8
+King son of god Wima *	ϷΑΟ ΒΑΓΟΠΟΡΟ ΟΟΗΜΟ	16	cw	οροοοημοϸαο	βαγοπ	7	1,2,3,6,7,8,9	4	10
+King son of god Wima *	ϷΑΟ ΒΑΓΟΠΟΡΟ ΟΟΗΜΟ	16	ccw	ογαβοαϸομηο	οοροπ	8	1,2,3,4,7,8,9,10	5	10
+Kushan son of god *	ΚΟϷΑΝΟ ΒΑΓΟΠΟΡΟ	14	cw	ροκοϸανοβαγ	οπο	7	1,2,3,5,8,9,11	4	7
+Kushan son of god *	ΚΟϷΑΝΟ ΒΑΓΟΠΟΡΟ	14	ccw	ροπογαβοναϸ	οκο	8	1,2,3,5,7,8,9,11	5	8
+King of kings short *	ϷΑΟΝΑΝΔΕ ϷΑΙ	11	cw	ιϸαονανδεϸα		8	1,2,3,5,8,9,10,11	5	7
+King of kings short *	ϷΑΟΝΑΝΔΕ ϷΑΙ	11	ccw	νανοαϸιαϸεδ		8	1,3,5,6,7,9,10,11	5	8
+Just king *	ΛΑΔΕΙΓΟ ϷΑΟ	10	cw	length outside model					7
+Just king *	ΛΑΔΕΙΓΟ ϷΑΟ	10	ccw	length outside model					8
+Righteous king *	ΡΑϷΤΟΓΟ ϷΑΟ	10	cw	length outside model					7
+Righteous king *	ΡΑϷΤΟΓΟ ϷΑΟ	10	ccw	length outside model					6
+Victory and royalty *	ΟΑΝΙΝΔΟΓΟ ϷΑΟ	12	cw	οϸαοοανινδο	γ	6	1,2,3,8,9,10	3	7
+Victory and royalty *	ΟΑΝΙΝΔΟΓΟ ϷΑΟ	12	ccw	αϸογοδνιναο	ο	7	1,2,3,4,6,8,9	4	6
+King Wanu-saw *	ϷΑΟ ΟΑΝΟΣΑΟ	10	cw	length outside model					4
+King Wanu-saw *	ϷΑΟ ΟΑΝΟΣΑΟ	10	ccw	length outside model					6
+Unverified blend *	ϷΑΡΟ ΟΑΝΑΧΑΟ	11	cw	ϸαροοαναχαο		1	1	0	1
+Unverified blend *	ϷΑΡΟ ΟΑΝΑΧΑΟ	11	ccw	οραϸοαχαναο		6	1,2,3,4,7,9	3	6
+Wima variant *	ϷΑΟ ΟΟΕΜΟ ΤΑΚΤΟΟ	14	cw	τακτοοϸαοοο	εμο	6	3,4,6,7,9,10	4	8
+Wima variant *	ϷΑΟ ΟΟΕΜΟ ΤΑΚΤΟΟ	14	ccw	οαϸοοτκατομ	εοο	7	1,3,6,7,9,10,11	4	8
+Wima continuous Takto *	ΟΟΗΜΟ ΤΑΚΤΟ ΚΟϷΑΝΟ	16	cw	τοκοϸανοοοη	μοτακ	7	2,3,5,8,9,10,11	5	9
+Wima continuous Takto *	ΟΟΗΜΟ ΤΑΚΤΟ ΚΟϷΑΝΟ	16	ccw	ομηοοοναϸοκ	οτκατ	7	1,2,3,6,9,10,11	4	9
+King powerful *	ϷΑΟ ΟΑΖΟ ΟΟΗΜΟ	12	cw	αζοοοημοϸαο	ο	7	1,2,3,6,7,8,9	4	7
+King powerful *	ϷΑΟ ΟΑΖΟ ΟΟΗΜΟ	12	ccw	οζαοοαϸομηο	ο	7	1,2,3,7,8,9,10	4	8

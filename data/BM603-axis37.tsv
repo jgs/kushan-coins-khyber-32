@@ -1,0 +1,49 @@
+specimen	axis	position	letter	distance_to_axis_px_positive_on_right	sensitivity_low	sensitivity_high
+BM	inner feet	6	Α	49.38	45.09	53.67
+BM	inner feet	7	Ν	21.27	16.6	26.39
+BM	inner feet	8	Α	1.4	-3.39	6.73
+BM	inner feet	9	Χ	-23.98	-28.47	-18.87
+BM	inner feet	10	Α	-45.65	-49.94	-41.36
+BM	inner feet	11	Ο	-50.97	-55.25	-46.68
+BM	outer feet	6	Α	45.92	41.89	49.95
+BM	outer feet	7	Ν	16.11	10.88	21.35
+BM	outer feet	8	Α	-3.88	-9.14	1.48
+BM	outer feet	9	Χ	-28.92	-33.74	-23.9
+BM	outer feet	10	Α	-49.11	-53.14	-45.07
+BM	outer feet	11	Ο	-52.35	-56.38	-48.32
+BM	all feet	6	Α	47.73	43.56	51.9
+BM	all feet	7	Ν	18.77	13.9	23.96
+BM	all feet	8	Α	-1.16	-6.11	4.2
+BM	all feet	9	Χ	-26.4	-30.99	-21.31
+BM	all feet	10	Α	-47.35	-51.52	-43.19
+BM	all feet	11	Ο	-51.67	-55.83	-47.5
+BM	hem	6	Α	50.26	45.5	55.32
+BM	hem	7	Ν	22.61	15.5	30.76
+BM	hem	8	Α	2.79	-4.5	11.37
+BM	hem	9	Χ	-22.66	-29.5	-14.33
+BM	hem	10	Α	-44.7	-49.5	-38.54
+BM	hem	11	Ο	-50.56	-54.91	-46.21
+CNG	inner feet	6	Α	147.15	133.22	161.07
+CNG	inner feet	7	Ν	56.59	42.56	71.79
+CNG	inner feet	8	Α	0.37	-14.57	16.9
+CNG	inner feet	9	Χ	-68.19	-82.12	-52.54
+CNG	inner feet	10	Α	-127.33	-141.25	-113.41
+CNG	inner feet	11	Ο	-143.09	-157.01	-129.16
+CNG	outer feet	6	Α	154.11	139.66	168.56
+CNG	outer feet	7	Ν	67.84	52.59	84.2
+CNG	outer feet	8	Α	12.57	-3.92	30.68
+CNG	outer feet	9	Χ	-56.68	-72.18	-39.19
+CNG	outer feet	10	Α	-118.7	-133.15	-104.25
+CNG	outer feet	11	Ο	-139.11	-153.56	-124.66
+CNG	all feet	6	Α	150.59	136.4	164.77
+CNG	all feet	7	Ν	62.07	47.44	77.86
+CNG	all feet	8	Α	6.29	-9.41	23.6
+CNG	all feet	9	Χ	-62.63	-77.25	-46.08
+CNG	all feet	10	Α	-123.19	-137.38	-109.01
+CNG	all feet	11	Ο	-141.21	-155.4	-127.03
+CNG	hem	6	Α	155.23	140.7	169.85
+CNG	hem	7	Ν	69.7	47.37	94.39
+CNG	hem	8	Α	14.61	-9.48	42.18
+CNG	hem	9	Χ	-54.74	-77.32	-27.83
+CNG	hem	10	Α	-117.22	-134.0	-96.02
+CNG	hem	11	Ο	-138.4	-152.93	-123.86
