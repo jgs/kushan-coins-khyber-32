@@ -1,10 +1,15 @@
-# The Moon and the Sun on Kushan coins
+[![The Moon and the Sun on Kushan coins. Khyber 32 and two pierced coppers.](assets/cover.svg)](Kushan-study.pdf)
 
-**Anxo (@jgs) · Independent research note · 17 December 2026 · v1.0**
+<p align="center">
+  <strong><a href="Kushan-study.pdf">Read the 17-page study</a></strong>　·　
+  <a href="https://github.com/jgs/kushan-coins-khyber-32/archive/refs/heads/main.zip">Download the photo viewer</a>　·　
+  <a href="EVIDENCE.md">Methods</a>　·　
+  <a href="SOURCES.md">Sources and credits</a>
+</p>
 
-[Illustrated study, 17 pages](Kushan-study.pdf) · [Downloadable HTML with photo zoom](Kushan-study.html) · [Evidence and methods](EVIDENCE.md) · [Sources, prior work and photograph credits](SOURCES.md)
+## Which coin is different?
 
-Why does the middle figure group look different? The reverses below are photographs 31, 32 and 33 in Afridi and Qazi’s 2025 study of Huvishka gold from District Khyber, Pakistan. The article groups all three under a single warrior type.
+Look at the space between each figure and the rim. On **31** and **33**, long standards frame the pair. On **32**, two short inscriptions occupy that space. Why did all three appear together under the same warrior type?
 
 | 31 | 32 | 33 |
 |:---:|:---:|:---:|
@@ -12,9 +17,11 @@ Why does the middle figure group look different? The reverses below are photogra
 
 B. K. Afridi and M. N. Qazi, [2025, p. 1704](https://tpmap.org/submission/index.php/tpm/article/download/3676/2736/8182#page=16), [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/). Complete reverse photographs arranged in numerical order.
 
-## A proposed identification for photograph 32
+**My reading of photograph 32 is Mao at left and Miiro at right, the Moon and the Sun.** On the earlier pierced coppers, the identity of the two figures remains open. The photographs below show why the same question leads to different answers.
 
-**I propose Mao on the left and Miiro on the right.** Compare the arc beside the left shoulder, radiating marks behind the right head, the inward hand and two short side inscriptions with the labelled type below. The type supplies ΜΑΟ and ΜΙΙΡΟ. The published photograph is too small to certify every letter.
+## 01　Khyber 32 · Huvishka gold
+
+Compare the arc beside the left shoulder, the radiating marks behind the right head and the inward reach of the hand with BM 1264. The labels on this reference type read **ΜΑΟ** and **ΜΙΙΡΟ**. The resolution of photograph 32 limits how many individual letters we can check.
 
 | BM 1264 · Moon and Sun | BM 1126 · Skando-Komaro and Bizago |
 |---|---|
@@ -22,11 +29,18 @@ B. K. Afridi and M. N. Qazi, [2025, p. 1704](https://tpmap.org/submission/index.
 
 [Cribb and Bracey, II, pp. 501 and 526–527](https://zenodo.org/records/17184078). Photographs © 2025 The Trustees of the British Museum, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-The proposed catalogue match is Huvishka 116, E.G2-ii 1C/2c, provisionally Göbl 295. The question concerns the photograph above the number. Checking the authors’ original register might reveal an image placement issue, a group heading that spans too many examples or a different attribution. **The celestial type itself is well documented.** I found no earlier explicit reassignment of this illustration in the accessible material reviewed. Priority remains open.
+**Proposed match** — Huvishka 116, E.G2-ii 1C/2c, provisionally Göbl 295. The celestial type is well documented. The question concerns the photograph printed above number 32. The original register could help distinguish an attribution problem from a misplaced image or group heading. Priority for this observation remains open.
 
-The two best portrait matches among 24 comparisons remained BM 1266 and BM 1264 in all 24 quarter-ring exclusions. BM 1266 shows the Sun alone. A close portrait match can narrow a search while leaving the other face undecided.
+<details>
+<summary><strong>How much does the portrait on the other side tell us?</strong></summary>
 
-## An earlier pair on pierced copper
+Among 24 comparisons, BM 1266 and BM 1264 took the top two places in all 24 tests that hid a quarter of the outer ring. They did so in 18 of 24 tests that hid half. The windows overlap. These counts measure sensitivity to masking.
+
+BM 1266 shows the Sun alone. The king’s portrait helps narrow the search, but identifying the pair requires evidence from the reverse. [Inspect the measurements and limitations](EVIDENCE.md#photograph-32-and-die-comparisons).
+
+</details>
+
+## 02　Two pierced coppers · Attributed to Wima Takto
 
 | British Museum 1922,0423.27 · BM 603 | CNG 354, lot 292 |
 |---|---|
@@ -34,26 +48,34 @@ The two best portrait matches among 24 comparisons remained BM 1266 and BM 1264 
 
 Left photograph © 2025 The Trustees of the British Museum, [Cribb and Bracey I, fig. 3.20](https://zenodo.org/records/17184078), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Right photograph © Classical Numismatic Group, LLC, [www.cngcoins.com](https://www.cngcoins.com/Coin.aspx?CoinID=287824).
 
-The earlier coppers are attributed to Wima Takto. Each has one hole. Could the pair also be Mao and Miiro? The full study makes the strongest case I can for that interpretation and tests what would count against it.
+**Two standing figures, unidentified.** Both coins have one hole. One cuts the rim and the other interrupts the space between the figures. Attachment is plausible. The holes alone cannot tell us when they were made or whether either owner wore the coin as an amulet.
 
-- **Pages 5–8** compare the seated ruler, the contrasting heads, possible cap, diadem and crescent, Peshawar reliquary and labelled solar types without prominent rays.
-- **Pages 9–11** examine the cloak, black wedges, flared tunics, hands, sword, boots, ground line and possible staff or emblem.
-- **Pages 12–13** test the Bactrian legend ΤΑΡΟΟΑΝΑΧΑΟ […], including names, a victory title and the possibility of two labels.
-- **Pages 14–15** test the geometry of the perforations, dates of documentation, personal wear, protective use and selective survival.
-- **Pages 16–17** give the assessment, evidence that could change it, bibliography and image credits.
+The visible sequence **…ΟΟΑΝΑΧΑΟ…** has no secure interpretation here. The longer reading tested in the study, especially the initial ΤΑΡ, is tentative. The surviving letters fit neither a straightforward pair of celestial names nor a secure identification of the figures.
 
-I would retain **two standing figures, unidentified** for the copper reverse. Both celestial and armed interpretations have visual support. The names fail a direct spelling test. The holes make later attachment credible. They do not tell us what the owners believed.
+| In the [illustrated study](Kushan-study.pdf) | What to look for |
+|:---|:---|
+| **05–08** · Heads and shoulders | The seated ruler, a possible cap, the crescent and the Peshawar reliquary |
+| **09–11** · Dress and pose | Cloaks, tunics, hands, sword, boots, ground line and a possible staff |
+| **12–13** · Bactrian legend | Tests of a name, a victory title and two separate labels |
+| **14–15** · Perforations | Hole position, wear, first documentation and selective survival |
+| **16–17** · Assessment | What could change the reading, bibliography and photograph credits |
 
-## How to inspect and reproduce the checks
+## Inspect the photographs and rerun the checks
 
-Download this directory intact. Open `Kushan-study.html` in a browser and select any photograph. The viewer opens the relevant area of the full image. Use **Fit** for the entire frame and **Esc** to return. GitHub’s source preview does not run the viewer.
+1. [Download the archive](https://github.com/jgs/kushan-coins-khyber-32/archive/refs/heads/main.zip) and extract it. Keep the `images` directory beside `Kushan-study.html`.
+2. Open [Kushan-study.html](Kushan-study.html) locally in a browser. Select a photograph to zoom, **Fit** for the full frame and **Esc** to return.
+3. From the extracted directory, run the offline check with Python’s standard library.
 
 ```sh
 python -B verify.py
 ```
 
-This offline check uses the Python standard library. It verifies all 24 photograph hashes, recomputes portrait rankings and masking tests from the sector table, reports emblem overlap and recomputes the circular name comparisons. [Methods](EVIDENCE.md) describes the optional image registration script, what the archive includes and where the original inputs are still needed.
+The [script](verify.py) checks all 24 photograph hashes and recomputes portrait rankings, masking results, emblem overlap and circular name comparisons from the [tables](data). The [methods](EVIDENCE.md) explain which original inputs the optional registration step requires.
 
-I would welcome a citation for an earlier reading of photograph 32, a clearer image tied to the authors’ numbering, or an independently photographed copper of type 052 preserving the heads and upper legend.
+**Can you help?** I would welcome an earlier published attribution of photograph 32, the original register, or another photograph of copper type 052 with the heads and upper legend intact. [Share a reference](https://github.com/jgs/kushan-coins-khyber-32/issues).
 
-Research assisted by Codex and Claude Fable 5.2. The comparisons are open to independent review. This noncommercial study includes photographs under different terms. See [credits and reuse](SOURCES.md) before sharing images separately.
+---
+
+Anxo ([@jgs](https://github.com/jgs)) · Independent research assisted by Codex and Claude Fable 5.2 · Study v1.0, 17 December 2026
+
+This noncommercial study includes photographs under different terms. Check [credits and reuse](SOURCES.md) before sharing images separately.
