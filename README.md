@@ -19,6 +19,11 @@ B. K. Afridi and M. N. Qazi, [2025, p. 1704](https://tpmap.org/submission/index.
 
 **My reading of photograph 32 is Mao at left and Miiro at right, the Moon and the Sun.** On the earlier pierced coppers, the identity of the two figures remains open. The photographs below show why the same question leads to different answers.
 
+> **18 December 2026 · Acknowledgement**
+> Joe Cribb agrees that the photograph above no. 32 in the Huvishka paper (p. 1704) shows the Mao–Miiro type. Personal communication, 17 December 2026, cited with permission. This agreement concerns the pictured gold reverse alone. Priority, the exact variety and the identities on the two coppers remain open.
+
+[Which no. 32?](SOURCES.md#two-catalogues-two-photographs) The same authors also published a Kanishka I catalogue. Its no. 32 shows Oesho.
+
 ## 01　Khyber 32 · Huvishka gold
 
 Compare the arc beside the left shoulder, the radiating marks behind the right head and the inward reach of the hand with BM 1264. The labels on this reference type read **ΜΑΟ** and **ΜΙΙΡΟ**. The resolution of photograph 32 limits how many individual letters we can check.
@@ -76,6 +81,6 @@ The [script](verify.py) checks all 24 photograph hashes and recomputes portrait 
 
 ---
 
-Anxo ([@jgs](https://github.com/jgs)) · Independent research assisted by Codex and Claude Fable 5.2 · Study v1.0, 17 December 2026
+Anxo ([@jgs](https://github.com/jgs)) · Independent research assisted by Codex and Claude Fable 5.2 · Study v1.1, 18 December 2026 · [Original edition](https://github.com/jgs/kushan-coins-khyber-32/blob/8737606631dcd2ac5cf603b9a0ca067bd4dddaf7/Kushan-study.pdf)
 
 This noncommercial study includes photographs under different terms. Check [credits and reuse](SOURCES.md) before sharing images separately.

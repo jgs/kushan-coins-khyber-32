@@ -2,12 +2,24 @@
 
 [Study](Kushan-study.pdf) · [Evidence](EVIDENCE.md) · [All 24 files and SHA-256 hashes](data/images.tsv)
 
-## The exact claim checked on 17 December 2026
+## Two catalogues, two photographs
+
+Bilal Khan Afridi and Muhammad Naeem Qazi published two Khyber studies in 2025. Both place a photograph numbered **32** on the sixteenth page of their respective PDFs.
+
+| Paper | Table | Illustrated entry | What no. 32 shows |
+|---|---|---|---|
+| [Huvishka, TPM 32(S1)](https://tpmap.org/submission/index.php/tpm/article/view/3676) | [p. 1696](https://tpmap.org/submission/index.php/tpm/article/download/3676/2736/8182#page=8) | [p. 1704, type 14, nos. 31–33](https://tpmap.org/submission/index.php/tpm/article/download/3676/2736/8182#page=16) | The group is labelled Skando-Komaro and Bizago. I identify the middle reverse as Mao and Miiro. |
+| [Kanishka I, IJSSB 3(8)](https://ijssbulletin.com/index.php/IJSSB/article/view/1117) | p. 1121, nos. 32–36 | p. 1128, nos. 32–36 | Four-armed Oesho. The authors associate no. 32 with Sur Kamar. |
+
+**Personal communication.** Joe Cribb agrees with the identification of the Huvishka photograph as the Mao–Miiro type (17 December 2026, cited with permission granted 18 December). The acknowledgement is limited to this identification. The proposed catalogue variety, die comparison and interpretation of the earlier pierced coppers remain the author’s own. The original photograph register is needed to trace how the grouping arose.
+
+## Priority check through 18 December 2026
 
 I looked for a previous publication explicitly assigning **the photograph above number 32 on page 1704** to the Mao and Miiro type. Separately I looked for an attribution of **the figures of BM 603 or CNG e354, 292** to that pair. I found neither explicit claim in the sources I could verify. I found ample precedent for the Huvishka type, discussion of the Wima Takto attribution and an earlier interpretation of the piercing as ornamental.
 
 Searches covered title and author combinations, article identifiers, corrections and errata, “Khyber 32”, Tukhta Baig, the reference numbers MK 156 and Göbl 295, Mao, Mah, Miiro, Mithra, Skando-Komaro, Bizago, Swabi 89, the museum registration, Wima and Vima Takto, the auction number and the Bactrian legend with and without a break. Russian and Urdu keyword variants were also tried. Search results and repeat illustrations can derive from a single source.
 
+- [Stefan Wolfgang Härtel, §6.1.3.6.2](https://refubium.fu-berlin.de/bitstream/handle/fub188/44467/Dissertation_Publikationsfassung.pdf#page=246) discusses Mao and Miiro facing each other on a Huvishka reverse. [Tandon, no. 89](https://coinindia.com/Swabi%20Hoard.pdf#page=9) records a Swabi example under Göbl 295. Both precede the Khyber publications and establish the earlier history of the type.
 - The [journal record](https://tpmap.org/submission/index.php/tpm/article/view/3676), [Academia record](https://www.academia.edu/166007819/) and [ResearchGate record](https://www.researchgate.net/publication/407308635) concern the same publication. The later [Shah Kas seal study](https://doi.org/10.5281/zenodo.20638139) cites it. I did not locate an explicit correction there.
 - The [Heritage 61537 lot 23013 description](https://coins.ha.com/itm/ancients/ancient-india/ancient-india-india-kushan-empire-huvishka-ca-ad-151-190-av-dinar-19mm-790-gm-11h-fine-inked-collection-number/a/61537-23013.s) gives a useful comparison for descriptive language. It cannot certify the inscription on 32.
 - Robert Göbl’s *System und Chronologie der Münzprägung des Kušānreiches* (1984) is cited indirectly here. The original die plates, doctoral documentation, the authors’ photograph register, private collections and unindexed publications remain gaps. A claim to be first would exceed this review.
@@ -17,6 +29,8 @@ Searches covered title and author combinations, article identifiers, corrections
 The photographs are separate works. Retain the credits, licence links and complete files. Technical export, scaling for display and browser zoom preserve the full photographic fields. No reconstructed details have been drawn in. The research collection is intended for noncommercial study. No blanket licence or endorsement applies.
 
 ### Khyber gold
+
+Bilal Khan Afridi and Muhammad Naeem Qazi (2025). [Recent Discoveries of Gold and Copper Coins of Kanishka I from Multiple Sites in District Khyber, Pakistan](https://doi.org/10.5281/zenodo.16993645). *International Journal of Social Sciences Bulletin* 3(8), pp. 1113–1130. Used to distinguish the plate numbers. No photographs from this paper are reproduced here.
 
 Bilal Khan Afridi and Muhammad Naeem Qazi (2025). [Newly Discovered Gold Coins of Huvishka from District Khyber (Pakistan): Numismatic and Archaeological Insights](https://tpmap.org/submission/index.php/tpm/article/view/3676). *TPM* 32, S1, pp. 1689–1705. [Table, p. 1696](https://tpmap.org/submission/index.php/tpm/article/download/3676/2736/8182#page=8) and [illustrations, p. 1704](https://tpmap.org/submission/index.php/tpm/article/download/3676/2736/8182#page=16).
 

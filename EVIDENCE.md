@@ -4,6 +4,10 @@
 
 ## Photograph 32 and die comparisons
 
+**Source check, 18 December 2026.** The relevant plate is on p. 1704 of the [Huvishka paper](https://tpmap.org/submission/index.php/tpm/article/download/3676/2736/8182#page=16). In the PDF checked here (SHA-256 `a02b630a45c4af808a71cfd0f6d949ca2c20e8ccf8deef303a85fc226f8169a2`), I compared the decoded image samples from the six photographs of nos. 31–33 with the corresponding repository PNGs. All six matched exactly. For no. 32 the portrait is 247 × 241 pixels and the reverse is 247 × 242. The match checks image provenance. It cannot resolve the ancient identity on its own.
+
+[Joe Cribb’s agreement](SOURCES.md#two-catalogues-two-photographs) concerns the Mao–Miiro attribution. The tests below address separate questions about individual letters and dies.
+
 The king’s pronged club, diagonal diadem ends and outer lettering help compare the portrait. The catalogued expansion ϷΑΟΝΑΝΟ ϷΑΟ ΟΟΗϷΚΙ ΚΟϷΑΝΟ gives “King of Kings, Huvishka, Kushan”. This is a type reading. The plate cannot verify every letter.
 
 For the opposite face, compare the angular middle and lower circle on the left with ΜΑΟ, read anticlockwise. Compare the parallel strokes, loop and lower circle at right with ΜΙΙΡΟ, read clockwise. The two short fields make sense beside the left shoulder arc and the right radiating surround. Check the longer legends and external standards on 31 and 33. A line below the feet can occur on both types.
